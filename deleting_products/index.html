@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Delete Product</title>
+</head>
+<body>
+
+  <h2>Product List</h2>
+
+  <ul id="productList">
+    <li>
+      Mobile 
+      <button onclick="deleteProduct(this)">Delete</button>
+    </li>
+    <li>
+      Laptop 
+      <button onclick="deleteProduct(this)">Delete</button>
+    </li>
+    <li>
+      Headphone 
+      <button onclick="deleteProduct(this)">Delete</button>
+    </li>
+  </ul>
+
+  <script>
+    function deleteProduct(button) {
+      // button no parent <li> remove karvu
+      button.parentElement.remove();
+    }
+  </script>
+
+</body>
+</html>

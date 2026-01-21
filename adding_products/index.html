@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Add New Product</h1>
+
+    <!-- Product Form -->
+    <form id="productForm">
+
+        <input 
+            type="text" 
+            id="title" 
+            placeholder="Product Name"
+        >
+
+        <input 
+            type="number" 
+            id="price" 
+            placeholder="Product Price"
+        >
+
+        <input 
+            type="text" 
+            id="image" 
+            placeholder="Product Image URL"
+        >
+
+        <input 
+            type="text" 
+            id="category" 
+            placeholder="Product Category"
+        >
+
+        <button type="submit">
+            Add Product
+        </button>
+
+    </form>
+
+    <hr>
+
+    <!-- Product List -->
+    <h2>Product List</h2>
+    <div id="productList"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

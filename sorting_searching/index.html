@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Filter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Product List</h2>
+
+<!-- Search -->
+<input type="text" id="searchInput" placeholder="Search by title" onkeyup="searchProduct()">
+
+<!-- Sort -->
+<select onchange="sortProduct(this.value)">
+  <option value="">Sort by price</option>
+  <option value="low">Low to High</option>
+  <option value="high">High to Low</option>
+</select>
+
+<!-- Filter -->
+<select onchange="filterProduct(this.value)">
+  <option value="all">All Category</option>
+  <option value="electronics">Electronics</option>
+  <option value="fashion">Fashion</option>
+</select>
+
+<hr>
+
+<ul id="productList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
